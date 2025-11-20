@@ -27,3 +27,46 @@ body {
 h1{
   color: red;
 }
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s ease-out;
+}
+
+/* Hiệu ứng mờ nhẹ cho toàn header khi sticky */
+header {
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.custom-dots li button {
+  background: white !important;
+  opacity: 0.5 ;
+}
+
+.custom-dots li.slick-active button {
+  background: #facc15 !important;
+  /* màu vàng Tailwind */
+  opacity: 1;
+}
+
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
